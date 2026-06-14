@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>InvoiceFlow – Sign In</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="auth-bg">
+
+  <div class="auth-wrapper">
+    <div class="auth-logo">
+      <div class="logo-icon">IV</div>
+      <span class="logo-text">InvoiceFlow</span>
+    </div>
+
+    <div class="auth-card">
+      <h2>Welcome back</h2>
+      <p class="auth-sub">Sign in to your account to continue</p>
+
+      <form id="loginForm">
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter username" autocomplete="off"/>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter password"/>
+        </div>
+        <div id="errMsg" class="err-msg" style="display:none"></div>
+        <button type="submit" class="btn-primary w-full">Sign In</button>
+      </form>
+
+      <p class="hint-text">Demo credentials &nbsp;·&nbsp; admin / admin123 &nbsp;|&nbsp; user / user123</p>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

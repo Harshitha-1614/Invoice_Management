@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: invoiceflow
+    env: python
+    buildCommand: "pip install -r Backend/requirements.txt"
+    startCommand: "gunicorn app:app --chdir Backend --bind 0.0.0.0:$PORT"
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
